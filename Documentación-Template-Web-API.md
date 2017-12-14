@@ -251,3 +251,15 @@ Nota: es importante cambiar el combo de la versión del documento swagger para e
 * Ligas de interés:
 1. ASP.net API Versioning (muy importante) https://github.com/Microsoft/aspnet-api-versioning
 2. Se recomienda informarse de WebApi.Versioning visualizando el siguiente video: https://www.youtube.com/watch?v=K5cIzbdU9WI 
+
+### Librerías recomendadas (no utilizadas)
+
+1. Unity.WebAPI para integrar el contenedor Unity para IoC
+2. Implementación de Refresh token, más en: http://bitoftech.net/2014/07/16/enable-oauth-refresh-tokens-angularjs-app-using-asp-net-web-api-2-owin/
+
+### Más Documentación:
+
+1. Las implementación para autenticación y autorización con OAuth2 Owin usando JWT se basa en las siguientes ligas, aquí se encontrará la documentación de como crear el servidor de autorización que emite los JWT:
+
+http://bitoftech.net/2014/06/01/token-based-authentication-asp-net-web-api-2-owin-asp-net-identity/
+http://bitoftech.net/2014/10/27/json-web-token-asp-net-web-api-2-jwt-owin-authorization-server/
